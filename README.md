@@ -28,13 +28,13 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,py,ts,js,nextjs,react,tailwind,electron,postgres,mysql,sqlite,supabase,docker,git,github&perline=18" width="780" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,py,js,electron,postgres,mysql,sqlite,supabase,docker,git,github&perline=18" width="780" alt="Tech stack" />
 </p>
 
 <p align="center">
   <sub>
-    <b>Languages</b> C# · C++ · Python · TypeScript · JavaScript &nbsp;|&nbsp;
-    <b>Frameworks</b> .NET · Next.js · React · Tailwind · Electron &nbsp;|&nbsp;
+    <b>Languages</b> C# · C++ · Python  &nbsp;|&nbsp;
+    <b>Frameworks</b> .NET · Electron &nbsp;|&nbsp;
     <b>Data</b> PostgreSQL · MySQL · SQLite · Supabase &nbsp;|&nbsp;
     <b>Tools</b> Docker · Git · GitHub
   </sub>
