@@ -1,4 +1,5 @@
 <!-- ===================== HERO ===================== -->
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/alisher-devtech/alisher-devtech/main/assets/banner.svg" width="100%" alt="Ali Sher - Full-Stack Developer"/>
@@ -26,6 +27,8 @@
 > *A clean data structure beats 500 lines of spaghetti code.*
 
 ### 🛠️ Tech Stack
+
+
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,py,js,electron,postgres,mysql,sqlite,supabase,docker,git,github&perline=18" width="780" alt="Tech stack" />
