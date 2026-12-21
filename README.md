@@ -1,5 +1,4 @@
 <!-- ===================== HERO ===================== -->
-
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/alisher-devtech/alisher-devtech/main/assets/banner.svg" width="100%" alt="Ali Sher - Full-Stack Developer"/>
@@ -16,6 +15,7 @@
 </p>
 
 </div>
+
 ## 👨‍💻  About Me
 
 - 🎓 BS Computer Science student at **UET Lahore**
@@ -69,7 +69,6 @@
 </p>
 
 ## 🌐 Let's Connect
-
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ali-sher-694aa53a2"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
